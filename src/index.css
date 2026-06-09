@@ -1,0 +1,35 @@
+@import url("@fortawesome/fontawesome-free/css/all.min.css");
+@import "tailwindcss";
+
+#root {
+  max-height: 100vh;
+  max-width: 100vw;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+  overflow-x: hidden;
+}
+.poppins {
+  font-family: "Poppins", sans-serif;
+  font-weight: 800;
+  font-style: normal;
+}
+
+.poppins-light {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.poppins-link {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.font-poppins {
+  font-family: "Poppins", sans-serif;
+}
+
+.user-card {
+  @apply h-10 w-10 bg-white rounded-lg shadow-md;
+}
